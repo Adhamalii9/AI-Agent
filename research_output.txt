@@ -1,0 +1,28 @@
+--- Research Output ---
+Timestamp: 2026-01-17 16:35:40
+
+{
+  "topic": "Capital of France",
+  "summary": "The capital of France is Paris. It has been the capital since its liberation in 1944.",
+  "sources": [
+    "Wikipedia"
+  ],
+  "tools_used": [
+    "wikipedia"
+  ]
+}
+
+--- Research Output ---
+Timestamp: 2026-01-17 16:42:22
+
+{
+  "topic": "Who built the pyramids?",
+  "summary": "The pyramids in the Giza complex, including the Great Pyramid, the pyramid of Khafre, and the pyramid of Menkaure, were built by ancient Egyptians during the Fourth Dynasty of the Old Kingdom, between approximately 2600 and 2500 BC.",
+  "sources": [
+    "Wikipedia"
+  ],
+  "tools_used": [
+    "wikipedia"
+  ]
+}
+

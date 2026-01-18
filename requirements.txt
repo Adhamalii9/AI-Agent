@@ -1,0 +1,11 @@
+langchain==0.2.16
+langchain-core==0.2.39
+langchain-community==0.2.16
+langchain-google-genai==1.0.10
+langsmith==0.1.147
+langchain-text-splitters==0.2.4
+
+pydantic
+python-dotenv
+duckduckgo-search
+wikipedia
